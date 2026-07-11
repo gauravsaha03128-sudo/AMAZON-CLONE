@@ -1,0 +1,147 @@
+* {
+    margin:0;
+    font-family: Arial;
+    border:border-box;
+    
+}
+
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+.nav-logo{
+    height:50px;
+    width: 100px;
+}
+
+.logo {
+    background-image: url("images.png");
+    background-size: cover;
+    height: 49px;
+    width: 95%;
+    align-items: baseline;
+
+}
+
+.border {
+    border:2px solid transparent; 
+}
+.border:hover{
+    border:1.5px solid white;
+}
+
+/* box 2 */
+
+.add-first{
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 22px;
+
+}
+
+.add-second{
+font-size: 1rem;
+margin-left: 3px;
+}
+
+.add-icon {
+    display: flex;
+    align-items: center;
+}
+
+/* box 3 */
+
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color:gold;
+    width: 625px;
+    height: 45px;
+    border-radius: 4px;
+    
+}
+
+.search-select{
+    background-color: #f3f3f3;
+    text-align: center;
+    width: 50px;
+    border-radius:4px;
+    border: none;
+}
+
+.search-input{
+    width: 100%;
+    font-size: medium;
+    border: none;
+}
+
+.search-icon{
+    width: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: medium;
+    color: #0f1111;
+}
+
+.nav-cart i{
+    font-size: x-large;
+    
+}
+
+.panel{
+    height: 40px;
+    display: flex;
+    background-color: #222f3d;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.panel-ops p{
+    display: inline;
+    margin-left: 15px;
+}
+
+.panel-ops {
+    width: 70%;
+    font-size: 0.85rem;
+}
+
+.panel-deals{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+
+/* hero section */
+.hero-section{
+    background-image: url(WhatsApp\ Image\ 2026-07-11\ at\ 1.47.06\ AM.jpeg);
+    height: 345px;
+    background-size: cover;
+    justify-content: center;
+    display: flex;
+    align-items: flex-end;
+}
+
+.hero-mssg{
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    bottom: 25px;
+    width: 80%;
+    margin-bottom: 25px;
+}
+
+.hero-mssg a{
+    color: blue;
+}
+
